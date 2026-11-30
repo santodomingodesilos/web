@@ -237,7 +237,8 @@
       if (!Array.isArray(items) || items.length === 0) { box.remove(); return; }
       var html = '';
       items.forEach(function (item) {
-        var t = item.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        var t = item.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                         .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         if      (item.style === 'h2') html += '<h2>' + t + '</h2>';
         else if (item.style === 'h3') html += '<h3>' + t + '</h3>';
         else                          html += '<p>'  + t + '</p>';

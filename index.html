@@ -209,8 +209,9 @@
       if (!Array.isArray(items) || items.length === 0) { box.remove(); return; }
       var html = '';
       items.forEach(function (item) {
-        var t = item.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-        t = t.replace(/https?:\/\/[^\s<]+[^\s<.,;:!?)\]"']/g, function (u) {
+        var t = item.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                         .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        t = t.replace(/https?:\/\/(?:(?!&quot;|&#39;)[^\s<"'«»])*[^\s<.,;:!?)\]"'«»&]/g, function (u) {
           return '<a href="' + u + '" target="_blank" rel="noopener">' + u + '</a>';
         });
         if     (item.style === 'h2') html += '<h2>' + t + '</h2>';
