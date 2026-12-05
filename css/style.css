@@ -558,6 +558,8 @@ main .contact-info strong { color: var(--azul); }
   margin: 4px 0 16px 24px;
 }
 
+.santo-foto-escudo { width: 220px; }
+
 .santo-foto img {
   display: block;
   width: 100%;
@@ -616,6 +618,8 @@ main .contact-info strong { color: var(--azul); }
     max-width: 360px;
     margin: 0 auto 20px;
   }
+
+  .santo-foto-escudo { max-width: 240px; }
 
   .page-layout {
     grid-template-columns: 1fr;
