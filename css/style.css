@@ -581,6 +581,13 @@ main .contact-info strong { color: var(--azul); }
   margin: 8px 0 20px;
 }
 
+.himno-descargas {
+  margin: -8px 0 20px;
+  font-size: 0.95rem;
+}
+
+.himno-descargas a { white-space: nowrap; }
+
 .himno-letra {
   background: var(--gris-cl);
   border-left: 4px solid var(--dorado);
