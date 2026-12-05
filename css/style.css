@@ -550,8 +550,66 @@ main .contact-info strong { color: var(--azul); }
   color: rgba(255,255,255,0.5);
 }
 
+/* --- Páginas de santos: foto e himno --- */
+.santo-foto {
+  float: right;
+  width: 300px;
+  max-width: 45%;
+  margin: 4px 0 16px 24px;
+}
+
+.santo-foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.santo-foto figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--texto-cl);
+  line-height: 1.4;
+}
+
+.santo-foto ~ h2 { clear: both; }
+
+.himno-audio {
+  display: block;
+  width: 100%;
+  margin: 8px 0 20px;
+}
+
+.himno-letra {
+  background: var(--gris-cl);
+  border-left: 4px solid var(--dorado);
+  border-radius: 0 6px 6px 0;
+  padding: 16px 24px;
+}
+
+.himno-estribillo {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--azul);
+  padding-left: 16px;
+}
+
+.fuente {
+  margin-top: 32px;
+  font-size: 0.85rem;
+  color: var(--texto-cl);
+}
+
 /* --- Responsive --- */
 @media (max-width: 768px) {
+  .santo-foto {
+    float: none;
+    width: auto;
+    max-width: 360px;
+    margin: 0 auto 20px;
+  }
+
   .page-layout {
     grid-template-columns: 1fr;
   }
